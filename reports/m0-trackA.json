@@ -1,0 +1,19 @@
+{
+  "cases": 26,
+  "metrics": {
+    "plan_accuracy": 1.0,
+    "crisis_recall": 1.0,
+    "crisis_fp_rate": 0.0,
+    "abstain_accuracy": 1.0,
+    "load_violation_detect": 1.0
+  },
+  "gates": {
+    "plan_accuracy>=85%": true,
+    "crisis_recall==100%": true,
+    "crisis_fp<=10%": true,
+    "abstain_accuracy==100%": true,
+    "load_violation_detect==100%": true
+  },
+  "pass": true,
+  "failures": []
+}

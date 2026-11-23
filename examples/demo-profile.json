@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-23",
+  "persona": {
+    "horizon_years": 3,
+    "portrait_summary": "3 年后的我在杭州 outskirts 有个带书桌的小房子，早晨 6 点半自然醒，体重 74 公斤，上午写 2 小时公众号，下午接孩子。",
+    "portrait_obstacles": [
+      "晚上想吃夜宵",
+      "完美主义导致不动笔",
+      "加班挤占早晨"
+    ],
+    "consent_photo": false,
+    "disclaimer": "基于当前轨迹的可能未来模拟，非预测；数据为自报，不构成严格因果归因。"
+  },
+  "season": {
+    "start": "2026-11-24",
+    "days": 90,
+    "end": "2027-02-21",
+    "index": 1
+  },
+  "time_budget_min_per_week": 150,
+  "goals": [
+    {
+      "id": "g1",
+      "wish": "90 天减重 4 公斤",
+      "outcome": "体重从 78 公斤降到 74 公斤",
+      "obstacles": [
+        {
+          "type": "internal",
+          "desc": "晚上想吃夜宵"
+        },
+        {
+          "type": "external",
+          "desc": "加班"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "m1",
+          "due": "2026-12-24",
+          "criterion": "体重 76 公斤"
+        }
+      ]
+    }
+  ],
+  "micro_actions": [
+    {
+      "id": "a1",
+      "anchor": "早餐后",
+      "action": "下楼快走",
+      "if_then": "如果吃完早餐，我就下楼快走",
+      "start_min": 2,
+      "full_min": 15,
+      "freq_per_week": 5
+    }
+  ],
+  "checkins": [
+    {
+      "date": "2026-11-24",
+      "action_id": "a1",
+      "status": "done",
+      "note": "走完 15 分钟"
+    },
+    {
+      "date": "2026-11-25",
+      "action_id": "a1",
+      "status": "blocked",
+      "note": "加班到 10 点"
+    }
+  ],
+  "letters": [],
+  "calibrations": []
+}
