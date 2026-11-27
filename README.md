@@ -20,7 +20,7 @@
 
 ```powershell
 # 安装 Skill 到 Codex
-Copy-Item -Recurse D:\codex\future-self\skill $env:USERPROFILE\.codex\skills\future-self
+Copy-Item -Recurse future-self\skill $env:USERPROFILE\.codex\skills\future-self
 
 # 引擎 CLI
 python skill\scripts\future_self.py selftest
